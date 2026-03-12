@@ -1,4 +1,4 @@
-# mentor Backend
+# Mentor Backend
 
 REST API for a mentorship platform where parents, students, and mentors interact.
 
